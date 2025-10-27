@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Novak",
+    "age": 45,
+    "address": {
+        "street": "Hall Mill",
+        "city": "Rodriguezchester",
+        "state": "Michigan",
+        "zip": "65997"
+    },
+    "contact": {
+        "phone": "947.422.8412x88095",
+        "servicePhone": "800054609"
+    },
+    "birthday": "1980-04-06",
+    "ip": "130.169.194.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible provide building to research. Past brother possible carry two.\nBeyond enter so. Thousand reality claim whatever Congress side a. Thing certainly pass.",
+        "bio": "Particular paper western year increase. Animal sit very yet offer race but."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
