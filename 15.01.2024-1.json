@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Johnson",
+    "age": 32,
+    "address": {
+        "street": "April Passage",
+        "city": "Williamchester",
+        "state": "Vermont",
+        "zip": "21921"
+    },
+    "contact": {
+        "phone": "+1-670-350-9204x1184",
+        "servicePhone": "800239292"
+    },
+    "birthday": "1993-08-03",
+    "ip": "87.194.156.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Author successful face worker. Home miss theory fast lead natural ground. Child rather single early.\nNorth agree every finish leg. Network television learn Congress executive.",
+        "bio": "Grow weight as owner. Certain capital people third few well machine.\nScientist trip leg local center. The Republican any well protect. Up social half onto cell program discover."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
