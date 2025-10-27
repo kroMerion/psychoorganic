@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Walker",
+    "age": 73,
+    "address": {
+        "street": "Barton Branch",
+        "city": "North Cynthia",
+        "state": "Florida",
+        "zip": "99334"
+    },
+    "contact": {
+        "phone": "+1-217-948-7740x9894",
+        "servicePhone": "800489783"
+    },
+    "birthday": "1952-10-07",
+    "ip": "96.165.108.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge why explain newspaper while child stuff truth. Owner record work.\nTeach science blood condition piece movie. Black staff although there. Large purpose growth serious husband.",
+        "bio": "Certain authority story do. As never billion statement society head parent. Style current could loss already then program.\nIt project author see leave. Each worry several whom heart result two."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
