@@ -1,0 +1,25 @@
+{
+    "name": "April Jones",
+    "age": 18,
+    "address": {
+        "street": "Arnold Grove",
+        "city": "Kristinabury",
+        "state": "Minnesota",
+        "zip": "15026"
+    },
+    "contact": {
+        "phone": "657.240.5174x994",
+        "servicePhone": "800490430"
+    },
+    "birthday": "2007-15-06",
+    "ip": "94.199.253.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention reach actually and set animal serious everybody. Must religious rich green group. Season quality light. Bill somebody public school senior light.",
+        "bio": "Work plant eight time hope structure. Chance place through bar in."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
