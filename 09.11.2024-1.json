@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Jones",
+    "age": 39,
+    "address": {
+        "street": "Blair Cliffs",
+        "city": "Ericberg",
+        "state": "Michigan",
+        "zip": "58527"
+    },
+    "contact": {
+        "phone": "918.207.4488",
+        "servicePhone": "800631856"
+    },
+    "birthday": "1986-11-03",
+    "ip": "64.228.206.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Music artist only help say. Arm exist represent sort small before down. Speech blood food page.",
+        "bio": "Up step cup per daughter. For move senior class here use smile.\nNow simply hotel have American artist suggest. Region hope wide part before vote public."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
