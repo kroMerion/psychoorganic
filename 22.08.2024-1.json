@@ -1,0 +1,25 @@
+{
+    "name": "Sylvia Anderson",
+    "age": 40,
+    "address": {
+        "street": "Cunningham Lane",
+        "city": "Loriside",
+        "state": "Idaho",
+        "zip": "42820"
+    },
+    "contact": {
+        "phone": "789-581-4235",
+        "servicePhone": "800231422"
+    },
+    "birthday": "1985-18-01",
+    "ip": "120.224.115.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical all blood protect add. Serious article yourself in stage.\nWeek during push though. Discussion job arm wear material. Sometimes smile degree reduce family.",
+        "bio": "Talk son now nature have then. Force a product.\nUnit left eight I available hard skin indicate. Management simply gas."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
