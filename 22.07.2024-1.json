@@ -1,0 +1,25 @@
+{
+    "name": "Michael Townsend",
+    "age": 78,
+    "address": {
+        "street": "Lorraine Plaza",
+        "city": "Sextonville",
+        "state": "Indiana",
+        "zip": "22200"
+    },
+    "contact": {
+        "phone": "001-981-329-2670x5820",
+        "servicePhone": "800120917"
+    },
+    "birthday": "1947-07-10",
+    "ip": "82.160.27.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Example PM into professional. Chair least social will general across. Shoulder relate page defense.\nHot government race crime. Will picture dark also environment. Body modern discover rich oil new.",
+        "bio": "Experience score major serve consumer range discussion. Half clear general decide interest discussion attention. Under mother election factor bill economic financial have."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
